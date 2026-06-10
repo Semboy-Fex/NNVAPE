@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VapeLog - 전자담배 액상 리뷰</title>
+    <style>
+        /* 기본 스타일 초기화 */
+        body, h1, h2, h3, p { margin: 0; padding: 0; }
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* 헤더 스타일 */
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+        header p { color: #bdc3c7; }
+
+        /* 네비게이션바 */
+        nav {
+            background-color: #34495e;
+            text-align: center;
+            padding: 1rem 0;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover { color: #1abc9c; }
+
+        /* 메인 컨텐츠 영역 */
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        /* 리뷰 카드 스타일 */
+        .review-card {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+        @media (min-width: 600px) {
+            .review-card { flex-direction: row; }
+        }
+        .review-image {
+            background-color: #ecf0f1;
+            width: 100%;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #7f8c8d;
+        }
+        @media (min-width: 600px) {
+            .review-image { width: 40%; }
+        }
+        .review-content {
+            padding: 1.5rem;
+            width: 100%;
+        }
+        .review-title {
+            font-size: 1.5rem;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+        .review-meta {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            margin-bottom: 1rem;
+        }
+        .tags span {
+            background-color: #1abc9c;
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+        }
+        
+        /* 푸터 */
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            background-color: #2c3e50;
+            color: #bdc3c7;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>VapeLog</h1>
+        <p>솔직하고 디테일한 전자담배 액상 리뷰 블로그</p>
+    </header>
+
+    <nav>
+        <a href="#">홈</a>
+        <a href="#">과일향 리뷰</a>
+        <a href="#">연초향 리뷰</a>
+        <a href="#">디저트향 리뷰</a>
+    </nav>
+
+    <main>
+        <article class="review-card">
+            <div class="review-image">
+                [액상 이미지 삽입 영역]
+            </div>
+            <div class="review-content">
+                <h2 class="review-title">알로에 베라 (Aloe Vera) - 아이스 팩토리</h2>
+                <div class="review-meta">작성일: 2026-06-10 | 평점: ⭐⭐⭐⭐⭐</div>
+                <div class="tags">
+                    <span>#과일멘솔</span>
+                    <span>#달달함</span>
+                    <span>#데일리</span>
+                </div>
+                <p style="margin-top: 15px;">
+                    국민 액상이라고 불릴 만큼 호불호가 적은 알로에 베라입니다. 첫 입에 들어오는 진한 알로에 주스의 단맛과, 날숨에 느껴지는 시원한 쿨링감이 완벽한 밸런스를 이룹니다. 코일 수명도 무난한 편이라 데일리로 강력 추천합니다.
+                </p>
+            </div>
+        </article>
+
+        <article class="review-card">
+            <div class="review-image">
+                [액상 이미지 삽입 영역]
+            </div>
+            <div class="review-content">
+                <h2 class="review-title">크림 시가 (Cream Cigar) - 클래식 베이프</h2>
+                <div class="review-meta">작성일: 2026-06-05 | 평점: ⭐⭐⭐⭐</div>
+                <div class="tags">
+                    <span>#연초향</span>
+                    <span>#디저트</span>
+                    <span>#타격감</span>
+                </div>
+                <p style="margin-top: 15px;">
+                    구수한 시가향 베이스에 부드러운 바닐라 크림이 얹어진 느낌입니다. 멘솔을 선호하지 않는 분들이 겨울철에 즐기기 좋은 묵직한 타격감을 자랑합니다. 단맛이 강하지 않아 쉽게 물리지 않습니다.
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 VapeLog. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
